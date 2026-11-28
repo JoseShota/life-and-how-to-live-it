@@ -35,6 +35,13 @@ npm run build
 | [`docs/prompts/`](docs/prompts) | Copy-paste prompts per phase |
 | [`AGENTS.md`](AGENTS.md) + [`.cursor/rules/`](.cursor/rules) | Rules any coding agent follows automatically |
 
+## How it's built
+I build this app with AI coding agents (Claude Code and Cursor). I decide what gets built and review the result; the agents implement it under written rules:
+- [`AGENTS.md`](AGENTS.md) and [`.cursor/rules/`](.cursor/rules) list the invariants no change may break: schema migrations, the XP ledger, date handling, signed money.
+- Work is split into small tickets with acceptance criteria ([`docs/05-ROADMAP.md`](docs/05-ROADMAP.md)). Risky tickets need an approved plan before any code.
+- Definition of done: a strict typecheck, 300+ tests and a bundle-size budget all pass, and the change is checked in the browser at tablet and laptop widths.
+- Notes that carry context from one work session to the next live in [`docs/handoffs/`](docs/handoffs).
+
 ## Stack
 React 18 · TypeScript (strict) · Dexie (IndexedDB) · Tailwind · Vite PWA · Vitest · Supabase (sync relay only, end-to-end encrypted) · Vercel
 
