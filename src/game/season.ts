@@ -20,7 +20,7 @@ export interface SeasonPhase { from: number; to: number; focus: string; doneWhen
 export const SEASON_PHASES: SeasonPhase[] = [
   { from: 1, to: 2, focus: 'Install the system: app on tablet and laptop, routine in the calendar, cards configured, log every peso', doneWhen: '14 days of logs, 3+ Perfect Days' },
   { from: 3, to: 4, focus: 'Offer: write 3 packages, update the website, list 30 warm contacts', doneWhen: 'Website live with the offer and a contact' },
-  { from: 5, to: 8, focus: 'Pipeline: 5 conversations a week, 1 automation case study every 2 weeks; December decisions', doneWhen: '≥ 1 paid automation project' },
+  { from: 5, to: 8, focus: 'Pipeline: 5 conversations a week, 1 automation case study every 2 weeks; decide on pending offers', doneWhen: '≥ 1 paid automation project' },
   { from: 9, to: 12, focus: 'Retainers and review: convert 1 or 2 clients to monthly; Season review; set Season 2', doneWhen: '≥ 1 retainer; 1-month shield full' }
 ];
 

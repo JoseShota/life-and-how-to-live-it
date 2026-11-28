@@ -7,7 +7,7 @@
 
 ## 1. The idea in one paragraph
 
-You run seven activities and you don't have a steady job. That's a lot of plates. The danger isn't that you'll fail at one of them. It's that your hours spread across all seven, none of them compounds, and your money never gets beyond "survive the month". **Life and How to Live It** turns your life into a game with three scoreboards:
+You run seven activities at once. That's a lot of plates. The danger isn't that you'll fail at one of them. It's that your hours spread across all seven and none of them compounds. **Life and How to Live It** turns your life into a game with three scoreboards:
 
 | Scoreboard | Question it answers | Main metric |
 |---|---|---|
@@ -108,9 +108,9 @@ Most people only work on *return* (investing tips). For you, **income is by far 
 
 ### Level 1 — Stop the bleeding (Months 0–1)
 - [ ] Log **every** transaction for 30 days (achievement: *Bookkeeper*). You can't optimize what you don't measure.
-- [ ] Enter each Banorte card's **limit, cut-off date (fecha de corte) and pay-by date (fecha límite de pago)** in the app.
+- [ ] Enter each credit card's **limit, cut-off date (fecha de corte) and pay-by date (fecha límite de pago)** in the app.
 - [ ] **Pay every card in full every month** (pay the *"pago para no generar intereses"* amount). Mexican credit card interest (CAT) is extremely high, often far above anything you could earn by investing. Revolving debt is the #1 enemy. If you carry debt now, use the **avalanche** method: pay minimums on everything and throw all extra money at the card with the highest rate.
-- [ ] Set up **automatic payment (domiciliación)** of the full statement balance from your debit card, if Banorte allows it for your cards.
+- [ ] Set up **automatic payment (domiciliación)** of the full statement balance from your debit card, if your bank allows it for your cards.
 - [ ] Keep utilization **< 30 %** of each limit (the app warns you).
 - [ ] **Use the different cut-off dates as a tool:** for a big planned purchase, buy right *after* a card's cut-off date. That gives you the longest interest-free window (~45–50 days). Only do this if you'll pay it in full.
 
@@ -121,7 +121,7 @@ Most people only work on *return* (investing tips). For you, **income is by far 
 
 | Bucket | % (start) | Where |
 |---|---|---|
-| Operating (living costs) | 50 % | Banorte debit |
+| Operating (living costs) | 50 % | Debit account |
 | Tax reserve | exact, per invoice | Separate savings account (*Apartado impuestos*). In RESICO the app computes it from each CFDI: ISR at the month's rate (1–2.5 %) minus what the client withheld, plus the IVA you'll pay over. The monthly declaration is due on the 17th |
 | Shield → then investments | 10 % to start, +2 points whenever a month beats your 3-month median income (Save More Tomorrow), up to 20 %+ | Emergency fund until 3 months, then 25 % to investments; at 6 months, all to investments |
 | Skills (courses, tools, AI credits) | 10 % | Debit |
@@ -165,24 +165,23 @@ In the app these are **wealth levels** (Treasury → The Road): 1 Stop the bleed
 
 ---
 
-## 5. The two December opportunities — decision framework
+## 5. Opportunities — decision framework
 
-You're waiting on two opportunities in December. Don't just wait. **Prepare for all four outcomes now**, so December is a decision, not a crisis.
+When a job or client opportunity is pending, don't just wait. **Prepare for every outcome in advance**, so the answer becomes a decision, not a crisis.
 
-### A. Before December (now → Dec 1)
-- [ ] Add both to the **Opportunity Pipeline** with: expected monthly value, probability, expected date, next action.
-- [ ] Set a follow-up date for each, and do it.
-- [ ] Write down your **walk-away number** (the minimum monthly pay + conditions that make it worth taking).
+### A. While an opportunity is pending
+- [ ] Add it to the **Opportunity Pipeline** with: expected monthly value, probability, expected date, next action.
+- [ ] Set a follow-up date, and do it.
+- [ ] Decide your minimum acceptable terms before the conversation, not during it. Keep them on your device, not in this repo.
 - [ ] Keep building the freelance/AI pipeline anyway. Never let "waiting" eat your hours.
 
 ### B. Scenario plan
 
 | Scenario | Action |
 |---|---|
-| ✅✅ Both offered | Score them with the matrix below. Negotiate one against the other. Ask if one can be part-time or a consultancy |
-| ✅❌ One offered | Score it. If it beats your walk-away number, take it and **keep the AI/freelance engine at a reduced but non-zero budget** (e.g. 5–7 h/week) |
-| ❌❌ Neither | No panic. You've already built the pipeline. Run a 6-week "Freelance Sprint": 10 conversations/week, 1 public case study/week |
-| ⏳ Delayed | Ask for a decision date. Pipeline keeps running |
+| ✅ Offered | Score it with the matrix below. If it clears your terms, take it and **keep the AI/freelance engine at a reduced but non-zero budget** (e.g. 5–7 h/week) |
+| ❌ Not offered | Keep going. The pipeline is already built. Run a 6-week "Freelance Sprint": 10 conversations/week, 1 public case study/week |
+| ⏳ Delayed | Ask for a decision date. The pipeline keeps running |
 
 ### C. Scoring matrix (score each 1–5, multiply by weight)
 
@@ -205,10 +204,10 @@ A steady job **doesn't kill the plan, it funds it**. The stable salary fills the
 |---|---|---|
 | 1–2 | **Install the system**: app on tablet + laptop, routine in calendar, cards configured, log every peso | 14 days of logs, 3+ Perfect Days |
 | 3–4 | **Offer**: write 3 packages, update website, list 30 warm contacts | Website live with offer + contact |
-| 5–8 | **Pipeline**: 5 conversations/week, 1 automation case study/2 weeks; December decisions | ≥ 1 paid automation project |
+| 5–8 | **Pipeline**: 5 conversations/week, 1 automation case study/2 weeks; decide on pending offers | ≥ 1 paid automation project |
 | 9–12 | **Retainers + review**: convert 1–2 clients to monthly; Season review; set Season 2 | ≥ 1 retainer; 1-month shield full |
 
-**Season 1 "boss fight":** *Steady income (a job, or a first retainer client; changed 2026-11-10: the user wants steady income first, from a job or from freelance in any of their fields) + 1-month emergency fund + 30-day Good-or-Perfect rate ≥ 60 % (a Good Day or a Perfect Day; changed 2026-11-09, because a Perfect Day is a rare stretch by design).*
+**Season 1 "boss fight":** *Steady income (a job or a first retainer client; changed 2026-11-10) + 1-month emergency fund + 30-day Good-or-Perfect rate ≥ 60 % (a Good Day or a Perfect Day; changed 2026-11-09, because a Perfect Day is a rare stretch by design).*
 
 ---
 
@@ -221,7 +220,7 @@ A steady job **doesn't kill the plan, it funds it**. The stable salary fills the
 | Routine | **Today → Daily routine** + **Ideal day** + `.ics` export in Settings |
 | Cards, debt, cut-off/pay-by alerts | **Money → Accounts**, alerts on Today |
 | Where money comes from | **Money → Wealth engine** (real MXN/h by activity) |
-| December opportunities, leads | **Money → Opportunity pipeline** |
+| Job and client opportunities, leads | **Money → Opportunity pipeline** |
 | Milestones | **Money → Wealth goals** |
 | Motivation | XP, levels, streaks, Perfect Day, achievements, **Agora** (rewards) |
 

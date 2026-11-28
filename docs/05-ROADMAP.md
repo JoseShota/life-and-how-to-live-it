@@ -14,7 +14,7 @@ Legend: 🟢 small (≤ 1 h) · 🟡 medium (1–3 h) · 🔴 large (split it fu
 | P0-1 🟢 | Run locally | `npm install && npm run dev` opens the app. `npm test` passes |
 | P0-2 🟢 | Deploy to Vercel/Cloudflare Pages | HTTPS URL works. See `07-DEPLOY.md` |
 | P0-3 🟢 | Install the PWA on the Android tablet (Chrome → ⋮ → Install app) + laptop (Chrome install icon) | App icon on both, opens standalone, works offline |
-| P0-4 🟢 | Personalize | Name, card limits/cut-off/pay-by days, December opportunities renamed, `.ics` imported into calendar |
+| P0-4 🟢 | Personalize | Name, card limits/cut-off/pay-by days, seeded opportunities renamed, `.ics` imported into calendar |
 
 ## Phase 1 — Polish & personal fit (Weeks 1–3)
 | ID | Ticket | AC |

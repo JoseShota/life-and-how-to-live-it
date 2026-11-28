@@ -1,6 +1,6 @@
 # AGENTS.md — Instructions for AI coding agents (Cursor, Claude Code, Copilot…)
 
-You are working on **Life and How to Live It**, a single-user, offline-first "life RPG" PWA (React + TypeScript + Dexie + Tailwind). It gamifies work quests, a daily routine and personal finance (MXN, Banorte cards) for one person, used on a tablet and a laptop.
+You are working on **Life and How to Live It**, a single-user, offline-first "life RPG" PWA (React + TypeScript + Dexie + Tailwind). It gamifies work quests, a daily routine and personal finance (MXN, Mexican credit cards) for one person, used on a tablet and a laptop.
 
 ## Read before coding
 1. `docs/01-PRD.md`: what the product is and isn't.

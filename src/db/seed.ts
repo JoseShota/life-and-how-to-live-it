@@ -62,8 +62,8 @@ export const SEED_GOALS: Omit<Goal, 'id'>[] = [
 ];
 
 export const SEED_OPPS: Omit<Opportunity, 'id' | 'createdAt'>[] = [
-  { title: 'December opportunity #1 (rename me)', status: 'applied', monthlyValue: 0, probability: 0.5, expectedDate: '2026-12-15', nextAction: 'Define follow-up date and what I need to prepare' },
-  { title: 'December opportunity #2 (rename me)', status: 'applied', monthlyValue: 0, probability: 0.5, expectedDate: '2026-12-15', nextAction: 'Define follow-up date and what I need to prepare' }
+  { title: 'Opportunity #1 (rename me)', status: 'applied', monthlyValue: 0, probability: 0.5, expectedDate: '2026-12-15', nextAction: 'Define follow-up date and what I need to prepare' },
+  { title: 'Opportunity #2 (rename me)', status: 'applied', monthlyValue: 0, probability: 0.5, expectedDate: '2026-12-15', nextAction: 'Define follow-up date and what I need to prepare' }
 ];
 
 /** Onboarding quest line, by area order. Turns setup into the first XP. */
@@ -79,8 +79,8 @@ export const SEED_TASKS: [number, string, 1 | 2 | 3 | 4 | 5, 1 | 2 | 3][] = [
   [4, 'Edit 1 short video (≤60 s) from existing footage', 2, 3],
   [5, 'Write 300 words', 2, 3],
   [6, 'Update homepage: who I help, offer, contact button', 3, 2],
-  [7, 'Money setup: enter limits, cut-off and pay-by days for my 3 Banorte cards', 2, 1],
-  [7, 'Rename my two December opportunities and set their next actions', 1, 1]
+  [7, 'Money setup: enter limits, cut-off and pay-by days for my credit cards', 2, 1],
+  [7, 'Rename my open opportunities and set their next actions', 1, 1]
 ];
 
 /**

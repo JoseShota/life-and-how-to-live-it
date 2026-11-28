@@ -5,9 +5,10 @@
 A personal, offline-first app for **tablet + laptop** that turns your work, routine and money into a game.
 
 - ⚔️ **Quests** for 8 areas: CIDE teaching · Weaving Memories · Freelance web dev · AI automation · Video · Writing · Personal website · Wealth & admin
-- 🛡️ **Routine**: up by 5:45, ≥ 7.5 h sleep, exercise, clean, newsletters + econ videos, 8 h deep work, money check-in, with streaks and a 🌟 Perfect Day bonus
-- ⏱️ **Focus timer** that feeds your 8-hour goal and your hours per area
-- 💰 **Treasury**: Banorte debit + 3 credit cards (cut-off / pay-by alerts, utilization), net worth, savings rate, **MXN-per-hour by activity**, opportunity pipeline (your December opportunities), wealth goals
+- 🛡️ **Routine**: wake time, sleep, exercise, cleaning, reading, deep work and a money check-in, with streaks and a 🌟 Perfect Day bonus
+- ⏱️ **Focus timer** that feeds your daily deep-work goal and your hours per area
+- 💰 **Treasury**: debit and credit accounts (cut-off / pay-by alerts, utilization), net worth, savings rate, **MXN-per-hour by activity**, an opportunity pipeline for job and client leads, wealth goals
+- 🔐 **Sync**: optional end-to-end encrypted sync between devices (AES-GCM, keys derived from a passphrase; the server never sees plaintext)
 - 🎮 **Game layer**: XP, levels and titles, coins, reward shop, achievements, reward toasts
 - 📅 Export your ideal day to your calendar (`.ics`) for reminders · JSON backup/restore · installable PWA
 
@@ -34,8 +35,11 @@ npm run build
 | [`docs/prompts/`](docs/prompts) | Copy-paste prompts per phase |
 | [`AGENTS.md`](AGENTS.md) + [`.cursor/rules/`](.cursor/rules) | Rules any coding agent follows automatically |
 
+## Stack
+React 18 · TypeScript (strict) · Dexie (IndexedDB) · Tailwind · Vite PWA · Vitest · Supabase (sync relay only, end-to-end encrypted) · Vercel
+
 ## Status
-**v0.1 MVP**: all screens working, data stored locally (IndexedDB), 13 unit tests passing. Next: Phase 0 (deploy + install), then Phase 1.
+In daily use on a tablet and a laptop. 300+ unit tests, a bundle-size budget enforced at build time, and schema migrations covered by tests. Work is planned as small tickets in [`docs/05-ROADMAP.md`](docs/05-ROADMAP.md).
 
 ## Screenshots
 ![Today on laptop](docs/screenshot-today.jpg)

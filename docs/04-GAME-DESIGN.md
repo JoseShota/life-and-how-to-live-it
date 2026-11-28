@@ -117,7 +117,7 @@ The laurels follow four roads, named after what the user said they are after. `A
 
 - **Runs are best runs.** A streak laurel counts the longest run of days ever (minimum versions keep a run alive), so a broken streak never takes a laurel back. Undoing the logs that earned it still does.
 - **Money at work** is `moneyIncome()` in `finance.ts`: income in the categories Interest and Investment returns, per month over the last 90 days, against the month of spending the Wealth Road uses. The three percentage laurels are kept once won (`KEPT`): a quiet quarter is not an undo.
-- **Steady income** is an opportunity of kind `job` or `retainer` marked won (`isSteady()`). The Season 1 boss uses the same rule (changed 2026-11-10 from "first retainer": the user wants steady income first).
+- **Steady income** is an opportunity of kind `job` or `retainer` marked won (`isSteady()`). The Season 1 boss uses the same rule (changed 2026-11-10 from "first retainer").
 - **Cost to the economy:** the 20 new laurels add about 5,975 XP (≈ 1,195 dr) spread over a year or more, about a tenth of the road to level 50. Existing keys, XP and unlocks are unchanged.
 - The user's wake time is still 05:45 in the plan; they said "wake up at 5" on 2026-11-10. Dawn Patrol counts the wake habit as it is set; changing the hour is theirs to decide (it moves the sleep math in `00-MASTER-PLAN.md` §3).
 

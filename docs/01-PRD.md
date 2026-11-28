@@ -4,7 +4,7 @@
 **Life and How to Live It** is a personal "life RPG". It's an installable web app (PWA) for one user, for use on a **tablet and a laptop**. It tracks work across 7+ activities, a daily routine, and personal finances, and rewards every good action with XP, coins, levels and achievements.
 
 ## User
-One person: an economist with no steady job who teaches at CIDE, works at Weaving Memories, freelances in web development, is learning AI automation, and has hobbies (video, writing, personal website). Uses **Banorte**: 1 debit card and 3 credit cards. Currency: **MXN**. Timezone: America/Mexico_City.
+One person: an economist who splits their week across several activities (teaching, client work, freelance web development, AI automation) and hobbies (video, writing, a personal website). Has a debit account and a few credit cards. Currency: **MXN**. Timezone: America/Mexico_City.
 
 ## Goals
 1. **Clarity.** In 5 seconds, the Today screen answers *"what should I do now, and how am I doing?"* (the Now card, then the three rings).
@@ -34,7 +34,7 @@ One person: an economist with no steady job who teaches at CIDE, works at Weavin
 | M2 | **Areas & quests** | 8 seeded areas (7 activities + Wealth & admin) with weekly-hour targets. Create/edit/delete quests with area, difficulty (5 levels → XP), priority, due date, notes. Complete/reopen (XP reversible). Filter by area. Onboarding quest line seeded |
 | M3 | **Routine habits** | 7 seeded habits: wake, sleep (number: hours), exercise, clean, intel, deep work (auto from Focus), money check-in. Streak counter, streak multiplier, Perfect Day bonus |
 | M4 | **Focus timer** | Start/stop timer per area (+ optional quest). Survives reload. Floating pill while running. Manual time entry. Sessions list with delete. XP 5 per 15 min. Full workday bonus at target |
-| M5 | **Money** | Accounts (Banorte debit, 3 credit cards, cash) with limit/cut-off/pay-by day. Income/expense/transfer (incl. card payment). Net worth, card debt, monthly income, savings rate. Card utilization + days to due. Spending pie. **Wealth engine** (MXN/h per activity, 90 d). **Opportunity pipeline** (expected value). **Wealth goals** |
+| M5 | **Money** | Accounts (debit, credit cards, cash) with limit/cut-off/pay-by day. Income/expense/transfer (incl. card payment). Net worth, card debt, monthly income, savings rate. Card utilization + days to due. Spending pie. **Wealth engine** (MXN/h per activity, 90 d). **Opportunity pipeline** (expected value). **Wealth goals** |
 | M6 | **Game layer** | Ledger-based XP/coins, level curve + titles, HUD, reward toasts, 9 achievements, the Agora (reward shop) with custom rewards |
 | M7 | **Archive** | 30-day habit heatmap, 7-day hours by area (stacked), 30-day XP chart |
 | M8 | **Settings & data** | Player name, daily work target, area names/hours, `.ics` routine export, notification permission, JSON export/import, reset |

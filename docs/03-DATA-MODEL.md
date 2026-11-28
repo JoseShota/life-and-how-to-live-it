@@ -51,7 +51,7 @@ v2 (no index changes): `areas`, `habits`, `rewards`, `goals` store a hand-drawn 
 | `accounts` | `id` | `order` | Bank accounts & cards |
 | `transactions` | `id` | `accountId, date, kind, areaId, transferId` | Money movements |
 | `goals` | `id` | `order` | Wealth goals / milestones |
-| `opportunities` | `id` | `status` | Job/client pipeline (incl. the two December opportunities) |
+| `opportunities` | `id` | `status` | Job/client pipeline |
 | `rewards` | `id` | — | Agora items (custom rewards) |
 | `xp` | `id` | `date, source, refId, ts` | **Append-only ledger** of XP/coin events |
 | `statements` | `id` | `accountId, cutoffDate, dueDate` | v4: one credit-card statement with the exact amounts (saldo al corte, pago para no generar intereses, pago mínimo) |
